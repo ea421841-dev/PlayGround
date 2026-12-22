@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#101619">
+<title>Urban Life RP — Bayview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="game-shell">
+  <canvas id="world" aria-label="Bayview city game world"></canvas>
+  <div class="vignette"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Urban Life home"><span class="brand-mark">UL<span>+</span></span><span class="brand-name">URBAN LIFE <i>ROLEPLAY</i></span></a>
+    <div class="location"><span class="live-dot"></span><div><b id="district">DOWNTOWN</b><small>BAYVIEW, SAN ANDREAS</small></div></div>
+    <div class="server-pill"><span class="signal">◉</span><div><b id="server-name">BAYVIEW PUBLIC</b><small><span id="online-count">1</span> PLAYERS ONLINE</small></div><button id="server-menu" class="icon-button" aria-label="Server browser">⌄</button></div>
+    <button class="avatar" id="profile-open" title="Character profile">J</button>
+  </header>
+  <section class="hud-left">
+    <div class="player-card"><div class="rank-badge">01</div><div class="player-meta"><b id="player-name">JORDAN REED</b><small><span id="job-label">CIVILIAN</span> <i>·</i> LVL <span id="level">1</span></small></div><button id="edit-name" class="tiny-edit" title="Edit character">✎</button></div>
+    <div class="status-card"><div class="status-row"><span>VITALS</span><span id="vitals-text">100%</span></div><div class="meter"><i id="health-meter"></i></div><div class="status-row second"><span>STAMINA</span><span>GOOD</span></div><div class="meter stamina"><i id="stamina-meter"></i></div><div class="wallet-row"><span>▣ &nbsp;<b id="cash">$2,450</b></span><span>✦ &nbsp;<b id="xp">0 XP</b></span></div></div>
+    <div class="minimap-card"><div class="mini-head"><span>NEIGHBORHOOD</span><span class="mini-compass">N ↑</span></div><canvas id="minimap" width="180" height="120"></canvas><div class="mini-foot"><span>◉ <b id="mini-district">CITY CENTER</b></span><span>0.8 mi</span></div></div>
+  </section>
+  <section class="hud-right">
+    <div class="weather"><span class="weather-icon">☀</span><div><b id="weather-label">CLEAR SKIES</b><small id="clock">09:41 AM</small></div><span class="temp">72°</span></div>
+    <div class="objectives"><div class="eyebrow"><span class="pulse"></span> YOUR NEXT MOVE</div><b id="objective-title">Make yourself at home</b><p id="objective-text">Explore Bayview and find your place in the city.</p><button id="objective-btn">VIEW OPPORTUNITIES <span>↗</span></button></div>
+    <div class="nearby"><div class="nearby-head"><span>NEARBY</span><span class="nearby-distance" id="nearby-distance"></span></div><div id="nearby-content"><span class="nearby-icon">⌖</span><span id="nearby-name">Bayview Avenue</span></div><button id="interact-btn" class="interact" hidden><kbd>E</kbd> INTERACT</button></div>
+  </section>
+  <div class="bottom-left"><span class="keycap">W</span><span class="keycap">A</span><span class="keycap">S</span><span class="keycap">D</span><span class="controls-label">MOVE</span><span class="keycap space">SHIFT</span><span class="controls-label">SPRINT</span></div>
+  <div class="bottom-center"><span class="world-coords" id="world-coords">BAYVIEW AVE · 0.8 MI TO COAST</span></div>
+  <div class="quickbar"><button class="quick-item" id="quick-phone"><span>▧</span><small>PHONE</small><kbd>1</kbd></button><button class="quick-item" id="quick-inventory"><span>▤</span><small>POCKETS</small><kbd>2</kbd></button><button class="quick-item" id="quick-map"><span>⌖</span><small>MAP</small><kbd>3</kbd></button><button class="quick-item" id="quick-emotes"><span>◌</span><small>EMOTES</small><kbd>4</kbd></button></div>
+  <div class="chatbox"><div id="chat-lines"><div class="chat-line system"><b>● BAYVIEW</b><span>Welcome to Bayview. Your story starts here.</span></div></div><form id="chat-form"><span>↵</span><input id="chat-input" placeholder="Press T to chat…" maxlength="180" autocomplete="off"><kbd>ENTER</kbd></form></div>
+  <button class="menu-button" id="menu-open"><span>☰</span> MENU</button>
+  <div id="modal-root"></div>
+  <div class="toast" id="toast"></div>
+  <div class="mobile-controls"><button id="mobile-interact">E</button><div class="mobile-pad"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div></div>
+</main>
+<script src="game.js"></script>
+</body></html>

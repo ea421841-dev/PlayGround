@@ -1,0 +1,41 @@
+{
+  "players": {
+    "8fa67dde-4ea9-43e2-b0fa-f25d1241608f": {
+      "name": "Jordan Reed",
+      "x": 38,
+      "y": 36,
+      "job": "Civilian",
+      "cash": 2450,
+      "xp": 0,
+      "updated": 1797955252644
+    },
+    "84cbbf17-1f73-4124-8256-1d1e8a7c4088": {
+      "name": "Jordan Reed",
+      "x": 38,
+      "y": 36,
+      "job": "Civilian",
+      "cash": 2450,
+      "xp": 0,
+      "updated": 1797955257648
+    },
+    "2ad1f027-18fb-493f-94e7-61fb1b7ec8dc": {
+      "name": "Test 1",
+      "x": 38,
+      "y": 36,
+      "job": "Civilian",
+      "cash": 2450,
+      "xp": 0,
+      "updated": 1797955273640
+    },
+    "4e58c560-a019-45c7-9afa-8d74312f794e": {
+      "name": "Test 2",
+      "x": 39,
+      "y": 36,
+      "job": "Civilian",
+      "cash": 2450,
+      "xp": 0,
+      "updated": 1797955273641
+    }
+  },
+  "bans": []
+}
